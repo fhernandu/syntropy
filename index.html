@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Classificador de Produtos</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Classificador de Produtos</h1>
+      <p>
+        Carregue uma <strong>base padrão</strong> com regras por categoria e uma
+        <strong>base de enriquecimento</strong> para complementar palavras-chave,
+        prioridade e mapeamentos manuais.
+      </p>
+
+      <section class="grid">
+        <article>
+          <h2>Produtos (entrada)</h2>
+          <textarea id="productsInput" spellcheck="false"></textarea>
+        </article>
+
+        <article>
+          <h2>Base padrão</h2>
+          <textarea id="standardBaseInput" spellcheck="false"></textarea>
+        </article>
+
+        <article>
+          <h2>Base enriquecida</h2>
+          <textarea id="enrichedBaseInput" spellcheck="false"></textarea>
+        </article>
+      </section>
+
+      <div class="actions">
+        <button id="classifyBtn">Classificar produtos</button>
+        <button id="resetBtn" class="secondary">Restaurar exemplos</button>
+      </div>
+
+      <section>
+        <h2>Resultado</h2>
+        <pre id="resultOutput">Clique em "Classificar produtos".</pre>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
